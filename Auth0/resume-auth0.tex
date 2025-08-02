@@ -1,0 +1,192 @@
+%%--------------------------------------------------------------------72
+%% This is an example CV created using altacv.cls (v1.1.5, 1 December
+%% 2018) written by LianTze Lim (liantze@gmail.com), based on the CV
+%% created by BusinessInsider at: 
+%%   http://www.businessinsider.my/a-sample-resume-for-marissa-mayer-2016-7/?r=US&IR=T
+%%
+%% It may be distributed and/or modified under the conditions of the
+%% LaTeX Project Public License, either version 1.3 of this license or
+%% (at your option) any later version. The latest version of this
+%% license is in:
+%%   http://www.latex-project.org/lppl.txt
+%% and version 1.3 or later is part of all distributions of LaTeX
+%% version 2003-12-01 or later.
+%%--------------------------------------------------------------------72
+
+%%--------------------------------------------------------------------72
+%% If you are using \orcid or academicons icons, make sure you have the
+%% academicons option here, and compile with XeLaTeX or LuaLaTeX.
+%\documentclass[10pt,a4paper,academicons]{altacv}
+
+%% Use the "normalphoto" option if you want a normal photo instead of
+%% cropped to a circle
+%\documentclass[10pt,a4paper,normalphoto]{altacv}
+
+\documentclass[10pt,letterpaper,ragged2e]{altacv}
+\usepackage{hyperref}
+\usepackage[canadian]{babel}
+
+%%--------------------------------------------------------------------72
+%% AltaCV uses the fontawesome and academicon fonts and packages.
+%% See texdoc.net/pkg/fontawecome and http://texdoc.net/pkg/academicons
+%% for full list of symbols. You MUST compile with XeLaTeX or LuaLaTeX
+%% if you want to use academicons.
+
+%% Change the page layout if you need to
+\geometry{left=1cm,right=9cm,marginparwidth=6.8cm,marginparsep=1.2cm,top=1.25cm,bottom=1.25cm}
+
+%%--------------------------------------------------------------------72
+%% Change the font if you want to, depending on whether you're using
+%% pdflatex or xelatex/lualatex
+\ifxetexorluatex
+    % If using xelatex or lualatex:
+    \setmainfont{Carlito}
+\else
+    % If using pdflatex:
+    \usepackage[utf8]{inputenc}
+    \usepackage{csquotes}
+    \usepackage[T1]{fontenc}
+    \usepackage[default]{lato}
+\fi
+
+%%--------------------------------------------------------------------72
+%% Change the colours if you want to
+\definecolor{QueensRed}{HTML}{9D1939}
+\definecolor{QueensBlue}{HTML}{11335D}
+\definecolor{QueensYellow}{HTML}{EEBD31}
+\definecolor{VividPurple}{HTML}{3E0097}
+\definecolor{SlateGrey}{HTML}{2E2E2E}
+\definecolor{LightGrey}{HTML}{666666}
+\colorlet{heading}{QueensRed}
+\colorlet{accent}{QueensBlue}
+\colorlet{emphasis}{QueensBlue}
+\colorlet{body}{QueensBlue}
+
+%%--------------------------------------------------------------------72
+%% Change the bullets for itemize and rating marker for \cvskill if you
+%% want to
+\renewcommand{\itemmarker}{{\small\textbullet}}
+\renewcommand{\ratingmarker}{\faCircle}
+
+%% sample.bib contains your publications
+%\addbibresource{sample.bib}
+
+%%--------------------------------------------------------------------72
+\begin{document}
+\name{Mark Drummond}
+\tagline{Cloud and Identity Systems Lead}
+\photo{2.5cm}{images/markdrummond}
+\personalinfo{
+    % Not all of these are required! You can add your own with
+    % \printinfo{symbol}{detail}
+    \href{mailto:mark@markdrummond.ca}{\printinfo{\faEnvelope}{mark@markdrummond.ca}}
+    \href{https://github.com/dmark}{\github{github.com/dmark}}
+    \href{https://linkedin.com/in/medrummond}{\linkedin{linkedin.com/in/medrummond}}
+    %\href{https://twitter.com/drumboots}{\twitter{@drumboots}}
+    \href{https://markdrummond.ca}{\homepage{markdrummond.ca}}
+    %\phone{971-55-6822037}
+    %\href{https://goo.gl/maps/FhEFST8zhLL2}{\location{Ontario, Canada}}
+    %\orcid{orcid.org/0000-0000-0000-0000} % Obviously making this up too. If you want to use this field (and also other academicons symbols), add "academicons" option to \documentclass{altacv}
+}
+
+%% Make the header extend all the way to the right, if you want.
+\begin{fullwidth}
+    \makecvheader
+\end{fullwidth}
+
+%%--------------------------------------------------------------------72
+%% Depending on your tastes, you may want to make fonts of itemize
+%% environments slightly smaller
+\AtBeginEnvironment{itemize}{\small}
+
+%%--------------------------------------------------------------------72
+%% Provide the file name containing the sidebar contents as an optional
+%% parameter to \cvsection. You can always just use \marginpar{...} if
+%% you do not need to align the top of the contents to any \cvsection
+%% title in the "main" bar.
+\cvsection[page1sidebar]{Experience}
+
+%%--------------------------------------------------------------------72
+\cvevent{Cloud and Identity Systems Lead}{\href{https://empire.ca}{Empire Life}}{June 2016 -- Ongoing}{Kingston, Ontario, Canada}
+\begin{itemize}
+\item As Cloud and Identity Systems Lead, I provide primary operational
+design, management, and support of Empire’s cloud-hosted
+Identity-as-a-Service solution, \href{https://auth0.com}{Auth0}, as well
+as our \href{https://cloud.google.com/}{Google Cloud Platform-based}
+``Digital Platform''.
+\item I design, test, integrate, and implement our IAM and cloud platform
+solutions, optimizing flexibility, stability, security, and cost. I am
+responsible for identifying, testing, and implementing enhancements and
+automation capabilities for data migrations, security best practices,
+and operational management standards to improve the efficiency of
+Development Operations.
+\end{itemize}
+\divider
+
+%%--------------------------------------------------------------------72
+\cvevent{Network/Server Analyst III}{\href{https://empire.ca}{Empire Life}}{January 2006 - June 2016}{Kingston, Ontario, Canada}
+\begin{itemize}
+\item As lead analyst for Empire Life's Customer Identity and Access Management services, I designed, built, and managed our Sun Microsystems and Forgerock-based Directory, Identity, and Access Manager solutions.
+\item I also took a leadership role in our integration of and migration to cloud-platform solutions, including Amazon Web Service, Heroku, and Acquia.
+\end{itemize}
+\divider
+
+
+%%--------------------------------------------------------------------72
+\cvevent{Technical Implementation Specialist}{\href{http://www.stantive.com/}{Stantive Technologies Group}}{December 2000 - January 2006}{Kingston, Ontario, Canada}
+\begin{itemize}
+\item Architecture, installation and support of Sun Microsystems-based hardware and software technology stacks for private and public-sector clients throughout eastern Ontario, primarily focused on Sun Java System communications, identity, and access management solutions.
+\item I helped design and build Identity and Access Management solutions for, amongst others, The Empire Life Insurance Company, the High Performance Computing Virtual Lab, and Queen's University Information and Technology Services.
+\end{itemize}
+%\divider
+
+
+%%--------------------------------------------------------------------72
+\cvsection{Projects}
+\cvevent{Auth0 Command Line Interface}{\href{https://github.com/dmark/authzero}{https://github.com/dmark/authzero}}{}{}
+\begin{itemize}
+    \item A command line interface to the Auth0 Management API, built with \href{https://nodejs.org/en/}{node.js},
+    \href{https://www.typescriptlang.org/index.html}{TypeScript}, and \href{https://oclif.io/}{oclif}.
+\end{itemize}
+\divider
+
+\cvevent{Auth0 User Management Interface}{\href{https://github.com/dmark/auth0-flask-utilities}{https://github.com/dmark/auth0-flask-utilities}}{}{}
+\begin{itemize}
+    \item A web interface for managing Auth0-hosted user accounts, built with
+    \href{https://www.python.org/}{Python} and \href{http://flask.pocoo.org/}{Flask}.
+\end{itemize}
+
+%%--------------------------------------------------------------------72
+%\cvsection{A Day of My Life}
+%% Adapted from @Jake's answer from
+%%   http://tex.stackexchange.com/a/82729/226
+%\wheelchart{outer radius}{inner radius}{comma-separated list of value/text width/color/detail}
+%% Some ad-hoc tweaking to adjust the labels so that they don't overlap
+%\wheelchart{1.5cm}{0.5cm}{
+%    25/10em/accent!30/\footnotesize\\[1ex]Sleeping \& dreaming about work,
+%    20/9em/accent!60/\footnotesize\\[1ex]Spending time with family,
+%    5/13em/accent!10/\footnotesize\\[1ex]Hobbies,
+%    20/15em/accent!40/\footnotesize\\[1ex]Working with stakeholders to define smooth business %continuity,
+%    30/10em/accent/\footnotesize\\[1ex]Overseeing provision of end-user services\, including help desk and technical support services,
+%    5/8em/accent!20/\footnotesize\\[1ex]Planning out task for upcoming day
+%}
+
+%\clearpage
+
+%%--------------------------------------------------------------------72
+%\cvsection[page2sidebar]{Publications}
+%\nocite{*}
+%\printbibliography[heading=pubtype,title={\printinfo{\faBook}{Books}},type=book]
+%\divider
+%\printbibliography[heading=pubtype,title={\printinfo{\faFileTextO}{Journal Articles}}, type=article]
+%\divider
+%\printbibliography[heading=pubtype,title={\printinfo{\faGroup}{Conference Proceedings}},type=inproceedings]
+
+%%--------------------------------------------------------------------72
+%% If the NEXT page doesn't start with a \cvsection but you'd still like
+%% to add a sidebar, then use this command on THIS page to add it. The
+%% optional argument lets you pull up the sidebar a bit so that it looks
+%% aligned with the top of the main column.
+%\addnextpagesidebar[-1ex]{page3sidebar}
+
+\end{document}

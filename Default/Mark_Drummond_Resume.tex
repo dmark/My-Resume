@@ -1,0 +1,178 @@
+%_______________________________________________________________________________
+% @brief	LaTeX2e Resume for Mark E. Drummond
+% @brief	Layout pinched from Kamil K Wojcicki
+% @brief		http://linux.dsplabs.com.au/resume-writing-example-latex-template-linux-curriculum-vitae-professional-cv-layout-format-text-p54/
+%
+% General LaTeX document format:
+%   \documentclass[options]{class}
+%   \usepackage[options]{package}
+%   ...
+%   \begin{document}
+%   \end{document}
+%
+% The space between \documentclass and \begin is the "preamble".
+%
+% General LaTeX command format:
+%
+%   \command[optional parameter]{parameter}
+%
+\documentclass[margin,line]{resume}
+\usepackage{graphicx}
+\usepackage{ifpdf}
+
+\ifpdf
+  % put here packages only for the PDF:
+  \DeclareGraphicsExtensions{.pdf,.png,.jpg,.mps}
+  \usepackage[pdftex]{hyperref}
+\else
+  % put here packages only for the DVI:
+\fi
+
+%_______________________________________________________________________________
+\begin{document}
+\name{\Large Mark E. Drummond}
+
+\begin{resume}
+
+%_______________________________________________________________________________
+% Contact Information
+\section{\mysidestyle Contact\\Information}
+Mark E. Drummond \hfill github: \href{github.com/dmark} \vspace{0mm}\\\vspace{0mm}%
+1461 Evergreen Drive \hfill mobile: +1 613 929 9268 \vspace{0mm}\\\vspace{0mm}%
+Kingston, Ontario, K7P 0M7 \hfill email: \href{mark@markdrummond.ca}  \vspace{0mm}\\\vspace{-4.5mm}%
+
+%_______________________________________________________________________________
+% Summary
+\section{\mysidestyle Summary}
+
+Experienced IT Professional with a passion for Cloud technology and lifelong learning. Lead technologist for Cloud Computing and Identity and Access Management.
+
+\begin{itemize}
+
+    \item Senior information systems analyst with particular strengths in
+        problem analysis and resolution, and communication of complex
+        technology to non-experts. Able to work to demanding time-lines with
+        multiple projects under minimal supervision.
+
+    \item Over 20 years managing UNIX and Linux systems in heterogeneous computing
+        environments, specializing in: Cloud computing technologies, networking
+        and information systems security, directory, identity and access
+        management.
+
+    \item Undergraduate in Economics at Queen's University, Kingston.
+
+\end{itemize}
+
+%_______________________________________________________________________________
+% Professional Experience
+\section{\mysidestyle Professional\\Experience}
+
+\textbf{The Empire Life Insurance Company}, Kingston, Ontario, Canada \vspace{2mm}\\\vspace{1mm}%
+\textsl{Cloud and Identity Systems Lead} \hfill \textbf{June 2016 -- present}\\
+        As the Cloud and Identity Systems Lead, I provide primary operational
+        design, management, and support of Empire's Google Cloud Platform-based
+        "Digital Platform", as well as our cloud-hosted Identity as a Service
+        solution, Auth0.
+
+        I design, test, integrate, and implement cloud-based solutions to
+        optimize digital platform flexibility, stability, security and cost. I
+        am responsible for identifying, testing, and implementing enhancements
+        and automation capabilities for data migrations, security best
+        practices, environment builds, and operational management standards to
+        improve the efficiency of Development Operations.
+
+\textsl{System Administrator III} \hfill \textbf{January 2006 -- June 2016}\\
+        As the lead analyst for Empire Life's mid-range Unix and Linux
+        platforms, I managed a collection of IBM Power Systems, Oracle Sun
+        Solaris and Red Hat Enterprise Linux servers providing J2EE application
+        services to clients, partners, and employees.
+
+        My responsibilities included architectural design and implementation,
+        leadership and direction for the future of our mid-range computing
+        platforms, day-to-day operational management,
+        2\textsuperscript{nd}/3\textsuperscript{rd} line technical support and
+        developer support.
+
+\textbf{STANTIVE Technology Group}, Kingston, Ontario, Canada \vspace{2mm}\\\vspace{1mm}%
+\textsl{Technical Implementation Specialist} \hfill \textbf{February 2004 -- January 2006}\\
+Architecture, installation and support of Sun Microsystems-based hardware and
+software technology solutions for private and public sector clients throughout
+eastern Ontario, with a focus on the Sun Java System (and its predecessors)
+communications, identity, and access management systems.
+
+\textsl{Pre-Sales Engineer} \hfill \textbf{December 2000 -- February 2004}\vspace{1.5mm}\\\vspace{0mm}%
+Pre-sales support including systems analysis and solution architecture design
+for Sun Microsystems-based hardware and software technology solutions.
+
+\pagebreak
+
+%_______________________________________________________________________________
+% Skills
+\section{\mysidestyle Skill\\Keywords}
+A loosely rated collection of keywords pertaining to my skill set:
+
+\begin{description}
+
+    \item[Expert:] IT Systems Architecture, IT Systems Analysis, IT Systems
+        Security, Problem \& Root Cause Analysis, Identity Management, Access
+        Management, Directory Services, OpenAM, OpenDJ, Unix, Ubuntu, AIX,
+        Solaris, PowerVM, WebSphere Application Server, Apache Web Server,
+        Internet Technologies, Services \& Protocols, DNS.
+
+    \item[Intermediate:] Google Cloud Platform, Auth0 IDaaS, Amazon Web
+        Services, Python, R, RStudio, Perl, git, Github, JBoss Enterprise
+        Application Server, Tomcat Application Server, Network Architecture,
+        Network Administration, Red Hat, CentOS, \LaTeX, Google Drive,
+        LibreOffice, OpenOffice, Microsoft Office, Markdown.
+
+    \item[Novice:] SQL, Getting \& Cleaning Data, Exploratory Data Analysis,
+        Clustering, Statistics, Pentaho, Informatica DQ \& MDM, MySQL,
+        PostgreSQL, MongoDB, Orange, JavaScript, Flask, Node.js, Clojure,
+        Haskell, Docker, IPython, NumPy, SciPy, pandas, Heroku, dotCloud,
+        Mercurial, Emacs, Jenkins, Pelican, Twitter API, MapReduce, Hadoop,
+        Pig, ElasticMapReduce.
+
+\end{description}
+
+%_______________________________________________________________________________
+% Education
+\section{\mysidestyle Education}
+
+%[This is a partial list. Please see linkedin.com/in/s19647 for additional
+%formal education details.]
+
+\textbf{Queen's University}, Kingston, Ontario, Canada \vspace{2mm}\\\vspace{1mm}%
+\textsl{Bachelor of Arts (Honours) -- Economics} \hfill \textbf{ September 2008 -- present}\\
+I am a part-time student at Queen's University, working my way toward an
+Honours undergraduate degree in Economics, with a minor focus on Politics and
+Philosophy.
+
+\textbf{Le College militaire royal (CMR)}, St-Jean sur Richelieu, Quebec, Canada \vspace{2mm}\\\vspace{1mm}%
+\textsl{CEGEP Diploma -- Science and Engineering} \hfill \textbf{August 1990 -- May 1995}\\
+While at CMR I completed the two-year College (CEGEP) Science \& Engineering
+general studies program, and began work on an undergraduate degree in Computer
+Science.
+
+\section{\mysidestyle Industry \& Professional Certification}
+
+\begin{itemize}
+%    \item Google Cloud Architect Professional
+    \item (ISC)\textsuperscript{2} \href{https://www.credly.com/badges/bd9d6744-b1f3-4357-9c92-f90e756e5ee6/linked_in_profile}{Certified Information Systems Security Professional}
+    \item IDPro.org \href{https://www.credly.com/badges/d40f90ea-3a46-4ea4-b960-d7ebade09f83?source=linked_in_profile}{Certified Identity Professional}
+\end{itemize}
+
+\section{\mysidestyle Personal Information}
+
+Does anyone care about this stuff?
+
+\begin{figure}[ht!]
+    \raggedleft
+\includegraphics[width=25mm]{Drummond.jpg}
+\end{figure}
+
+%_______________________________________________________________________________
+\end{resume}
+\end{document}
+
+%_______________________________________________________________________________
+% EOF

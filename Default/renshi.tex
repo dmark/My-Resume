@@ -1,0 +1,85 @@
+%_______________________________________________________________________________
+% @brief	LaTeX2e Resume for Mark E. Drummond
+% @brief	Layout pinched from Kamil K Wojcicki
+% @brief		http://linux.dsplabs.com.au/resume-writing-example-latex-template-linux-curriculum-vitae-professional-cv-layout-format-text-p54/
+%
+% General LaTeX document format:
+%   \documentclass[options]{class}
+%   \usepackage[options]{package}
+%   ...
+%   \begin{document}
+%   \end{document}
+%
+% The space between \documentclass and \begin is the "preamble".
+%
+% General LaTeX command format:
+%
+%   \command[optional parameter]{parameter}
+%
+\documentclass[margin,line]{resume}
+\usepackage{graphicx}
+\usepackage{ifpdf}
+
+\ifpdf
+  % put here packages only for the PDF:
+  \DeclareGraphicsExtensions{.pdf,.png,.jpg,.mps}
+  \usepackage[pdftex]{hyperref}
+\else
+  % put here packages only for the DVI:
+\fi
+
+%_______________________________________________________________________________
+\begin{document}
+\name{\Large Mark E. Drummond - Renshi}
+\begin{resume}
+
+%_______________________________________________________________________________
+% Contact Information
+\section{\mysidestyle Contact\\Information}
+Mark E. Drummond \hfill LinkedIn: \href{http://linkedin.com/in/s19647}{linkedin.com/in/s19647} \vspace{0mm}\\\vspace{0mm}%
+500 Grandtrunk Ave \hfill mobile: +1 613 328 1488 \vspace{0mm}\\\vspace{0mm}%
+Kingston, Ontario \hfill e-mail: \href{mailto:renshi@markdrummond.ca}{renshi@markdrummond.ca}  \vspace{0mm}\\\vspace{-4.5mm}%
+
+%_______________________________________________________________________________
+% Summary
+\section{\mysidestyle Summary}
+
+Renshi.
+
+%_______________________________________________________________________________
+% Professional Experience
+\section{\mysidestyle Professional\\Experience}
+
+Renshi.
+
+%_______________________________________________________________________________
+% Skills
+\section{\mysidestyle Skills}
+
+Renshi.
+
+%_______________________________________________________________________________
+% Education
+\section{\mysidestyle Education}
+    
+Renshi.
+
+\section{\mysidestyle Professional\\Training}
+
+Renshi.
+
+\section{\mysidestyle Personal\\Information}
+
+Renshi.
+
+\begin{figure}[ht!]
+    \raggedleft
+\includegraphics[width=25mm]{Drummond.jpg}
+\end{figure}
+
+%_______________________________________________________________________________
+\end{resume}
+\end{document}
+
+%_______________________________________________________________________________
+% EOF
